@@ -51,8 +51,8 @@ export class PluginDataSourceReadonlyMysqlClientV2 extends Plugin<any, Applicati
       });
     };
 
-    registerType('readonly-mysql', this.t('Read-only MySQL'), 3306);
-    registerType('readonly-doris', this.t('Read-only Doris'), 9030);
+    registerType('readonly-mysql', String(this.t('Read-only MySQL')), 3306);
+    registerType('readonly-doris', String(this.t('Read-only Doris')), 9030);
   }
 }
 
