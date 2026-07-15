@@ -50,7 +50,24 @@ yarn build @nocobase/plugin-data-source-manager
 
 Doris 通过 MySQL 协议连接，但元数据与部分类型（如 `LARGEINT`、`DATETIMEV2`、`ARRAY`）与标准 MySQL 不同。插件内置 `DorisIntrospector` 处理这些差异；建议使用 **只读 Doris** 入口而非 **只读 MySQL**。
 
-## 开发
+## 依赖兼容性说明
+
+插件管理器中的「依赖兼容性检查」会比较：
+
+- **插件的版本**：构建时写入 `dist/externalVersion.js` 的精确依赖版本
+- **版本范围**：当前 NocoBase 运行环境要求的范围（如 `2.0.x`）
+
+若你在 **NocoBase 2.1.x 源码** 中构建插件，但部署到 **Docker 2.0.x 镜像**，会出现 `@nocobase/*` 显示 `No` 的警告。这通常**不影响插件运行**，只是版本号记录不一致。
+
+**建议**：
+
+1. 在与运行环境相同版本的 NocoBase 中构建插件
+2. 或使用 `./manage.sh build-plugin`，脚本会自动将 `externalVersion` 对齐到 Docker 镜像版本
+
+```bash
+./manage.sh build-plugin
+./manage.sh restart
+```
 
 ```bash
 yarn build @tommyfgj/plugin-data-source-readonly-mysql
