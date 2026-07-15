@@ -1,0 +1,14 @@
+{
+  "Read-only MySQL": "只读 MySQL",
+  "Read-only Doris": "只读 Doris",
+  "Host": "主机",
+  "Port": "端口",
+  "Database": "数据库",
+  "Username": "用户名",
+  "Password": "密码",
+  "Enable SSL": "启用 SSL",
+  "Connect timeout (ms)": "连接超时（毫秒）",
+  "Pool maximum": "连接池最大连接数",
+  "Pool minimum": "连接池最小连接数",
+  "This field is required": "此字段为必填项"
+}

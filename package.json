@@ -1,0 +1,30 @@
+{
+  "name": "@tommyfgj/plugin-data-source-readonly-mysql",
+  "version": "2.1.24",
+  "description": "Read-only MySQL and Doris external data source plugin for NocoBase",
+  "displayName": "Read-only SQL data source",
+  "displayName.zh-CN": "只读 SQL 数据源",
+  "description.zh-CN": "连接外部 MySQL 或 Doris 数据库，以只读方式加载数据表。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tommyfgj/plugin-data-source-readonly-mysql.git"
+  },
+  "license": "AGPL-3.0",
+  "main": "dist/server/index.js",
+  "dependencies": {},
+  "devDependencies": {
+    "antd": "5.x",
+    "react": "18.x"
+  },
+  "peerDependencies": {
+    "@nocobase/actions": "2.x",
+    "@nocobase/client": "2.x",
+    "@nocobase/client-v2": "2.x",
+    "@nocobase/data-source-manager": "2.x",
+    "@nocobase/database": "2.x",
+    "@nocobase/flow-engine": "2.x",
+    "@nocobase/plugin-data-source-manager": "2.x",
+    "@nocobase/server": "2.x",
+    "@nocobase/test": "2.x"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "Read-only MySQL": "Read-only MySQL",
+  "Read-only Doris": "Read-only Doris",
+  "Host": "Host",
+  "Port": "Port",
+  "Database": "Database",
+  "Username": "Username",
+  "Password": "Password",
+  "Enable SSL": "Enable SSL",
+  "Connect timeout (ms)": "Connect timeout (ms)",
+  "Pool maximum": "Pool maximum",
+  "Pool minimum": "Pool minimum",
+  "This field is required": "This field is required"
+}
