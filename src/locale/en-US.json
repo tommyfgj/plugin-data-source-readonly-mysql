@@ -10,5 +10,20 @@
   "Connect timeout (ms)": "Connect timeout (ms)",
   "Pool maximum": "Pool maximum",
   "Pool minimum": "Pool minimum",
-  "This field is required": "This field is required"
+  "This field is required": "This field is required",
+  "Table": "Table",
+  "Name": "Name",
+  "Description": "Description",
+  "Sync from database": "Sync from database",
+  "Load tables from database": "Load tables from database",
+  "Sync field changes from database": "Sync field changes from database",
+  "Please select at least one table": "Please select at least one table",
+  "Tables loaded successfully": "Tables loaded successfully",
+  "Fields synchronized successfully": "Fields synchronized successfully",
+  "The field metadata of all loaded tables will be refreshed from the external database.": "The field metadata of all loaded tables will be refreshed from the external database.",
+  "Remove tables from NocoBase": "Remove tables from NocoBase",
+  "The physical database tables and their data will not be deleted.": "The physical database tables and their data will not be deleted.",
+  "Tables removed successfully": "Tables removed successfully",
+  "Load": "Load",
+  "Delete": "Delete"
 }

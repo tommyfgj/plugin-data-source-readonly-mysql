@@ -1,5 +1,6 @@
 import { Application, Plugin } from '@nocobase/client-v2';
 import type PluginDataSourceManagerClientV2 from '@nocobase/plugin-data-source-manager/client-v2';
+import { ReadonlyCollectionActions, ReadonlyDeleteCollectionV2 } from './CollectionActions';
 import SettingsForm from './SettingsForm';
 
 export class PluginDataSourceReadonlyMysqlClientV2 extends Plugin<any, Application> {
@@ -22,10 +23,13 @@ export class PluginDataSourceReadonlyMysqlClientV2 extends Plugin<any, Applicati
           },
         },
         disableAddFields: true,
-        disableConfigureFields: true,
-        allowCollectionCreate: false,
+        disableConfigureFields: false,
+        allowCollectionCreate: true,
         allowCollectionDeletion: true,
-        capabilities: { query: true, runSQL: false, syncFromDatabase: true },
+        AddCollection: ReadonlyCollectionActions,
+        DeleteCollection: ReadonlyDeleteCollectionV2,
+        capabilities: { query: true, runSQL: false },
+        isFieldInterfaceReadOnly: () => true,
         normalizeValues(values) {
           const options = values.options || {};
           return {

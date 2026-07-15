@@ -2,6 +2,7 @@ import { Plugin } from '@nocobase/client';
 import PluginDataSourceManagerClient from '@nocobase/plugin-data-source-manager/client';
 import DataSourceSettingsForm, { DorisDataSourceSettingsForm } from './DataSourceSettingsForm';
 import models from './models';
+import { ReadonlyCollectionActions } from './ReadonlyCollectionActions';
 import { ReadonlyDeleteCollection } from './ReadonlyDeleteCollection';
 
 export class PluginDataSourceReadonlyMysqlClient extends Plugin {
@@ -13,8 +14,9 @@ export class PluginDataSourceReadonlyMysqlClient extends Plugin {
       label: '{{t("Read-only MySQL", { ns: "@tommyfgj/plugin-data-source-readonly-mysql" })}}',
       DataSourceSettingsForm,
       disableTestConnection: false,
-      allowSyncFromDatabase: true,
+      allowCollectionCreate: true,
       allowCollectionDeletion: true,
+      AddCollection: ReadonlyCollectionActions,
       DeleteCollection: ReadonlyDeleteCollection,
     });
     manager.registerType('readonly-doris', {
@@ -22,8 +24,9 @@ export class PluginDataSourceReadonlyMysqlClient extends Plugin {
       label: '{{t("Read-only Doris", { ns: "@tommyfgj/plugin-data-source-readonly-mysql" })}}',
       DataSourceSettingsForm: DorisDataSourceSettingsForm,
       disableTestConnection: false,
-      allowSyncFromDatabase: true,
+      allowCollectionCreate: true,
       allowCollectionDeletion: true,
+      AddCollection: ReadonlyCollectionActions,
       DeleteCollection: ReadonlyDeleteCollection,
     });
   }

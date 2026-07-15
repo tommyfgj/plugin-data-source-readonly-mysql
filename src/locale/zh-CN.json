@@ -10,5 +10,20 @@
   "Connect timeout (ms)": "连接超时（毫秒）",
   "Pool maximum": "连接池最大连接数",
   "Pool minimum": "连接池最小连接数",
-  "This field is required": "此字段为必填项"
+  "This field is required": "此字段为必填项",
+  "Table": "数据表",
+  "Name": "名称",
+  "Description": "描述",
+  "Sync from database": "从数据库同步",
+  "Load tables from database": "从数据库加载表",
+  "Sync field changes from database": "同步数据库字段变更",
+  "Please select at least one table": "请至少选择一张表",
+  "Tables loaded successfully": "数据表加载成功",
+  "Fields synchronized successfully": "字段同步成功",
+  "The field metadata of all loaded tables will be refreshed from the external database.": "将从外部数据库刷新所有已加载表的字段元数据。",
+  "Remove tables from NocoBase": "从 NocoBase 中移除数据表",
+  "The physical database tables and their data will not be deleted.": "不会删除物理数据库中的表及其数据。",
+  "Tables removed successfully": "数据表移除成功",
+  "Load": "加载",
+  "Delete": "删除"
 }

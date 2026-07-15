@@ -24,18 +24,8 @@ yarn pm enable @tommyfgj/plugin-data-source-readonly-mysql
 
 > 若使用源码安装，请将插件目录放到 `packages/plugins/@tommyfgj/plugin-data-source-readonly-mysql`。
 
-## 依赖补丁
-
-当前版本的「从数据库加载表 / 同步字段 / 刷新状态 / 删除表」等功能，需要对 `@nocobase/plugin-data-source-manager` 做少量适配。
-
-补丁文件位于插件目录 `patches/plugin-data-source-manager.patch`。在 NocoBase **源码根目录**（含 `packages/` 的 `src/` 目录）执行：
-
-```bash
-git apply packages/plugins/@tommyfgj/plugin-data-source-readonly-mysql/patches/plugin-data-source-manager.patch
-yarn build @nocobase/plugin-data-source-manager
-```
-
-若插件是单独 clone 的，请将补丁路径替换为实际位置。
+插件通过 NocoBase 数据源类型的公开组件注入接口提供表管理 UI，**不需要修改或 patch
+`@nocobase/plugin-data-source-manager`**。
 
 ## 使用
 
@@ -62,12 +52,9 @@ Doris 通过 MySQL 协议连接，但元数据与部分类型（如 `LARGEINT`�
 **建议**：
 
 1. 在与运行环境相同版本的 NocoBase 中构建插件
-2. 或使用 `./manage.sh build-plugin`，脚本会自动将 `externalVersion` 对齐到 Docker 镜像版本
+2. 若使用 Docker，请在与镜像相同版本的 NocoBase 源码环境中构建发布包
 
-```bash
-./manage.sh build-plugin
-./manage.sh restart
-```
+## 开发
 
 ```bash
 yarn build @tommyfgj/plugin-data-source-readonly-mysql
